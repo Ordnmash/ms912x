@@ -250,6 +250,5 @@ int ms912x_connector_init(struct ms912x_device *ms912x)
 	ms912x->connector.polled =
 		DRM_CONNECTOR_POLL_CONNECT | DRM_CONNECTOR_POLL_DISCONNECT;
 
-	return drm_connector_attach_encoder(&ms912x->connector,
-					    &ms912x->encoder);
+	return drm_connector_attach_encoder(&ms912x->connector,&ms912x->encoder);
 }
