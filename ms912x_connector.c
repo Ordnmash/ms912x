@@ -12,7 +12,6 @@
 #include <drm/drm_print.h>
 
 #include "ms912x.h"
-
 static int ms912x_get_connector_type(struct ms912x_device *ms912x)
 {
 	int port_type;
