@@ -207,6 +207,7 @@ static enum drm_connector_status ms912x_detect(struct drm_connector *connector,
 			     connector_status_disconnected;
 }
 
+
 static const struct drm_encoder_funcs ms912x_encoder_funcs = {
 	.destroy = drm_encoder_cleanup,
 };
