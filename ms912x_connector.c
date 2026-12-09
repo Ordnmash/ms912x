@@ -215,7 +215,7 @@ static const struct drm_encoder_funcs ms912x_encoder_funcs = {
 static const struct drm_connector_helper_funcs ms912x_connector_helper_funcs = {
 	.get_modes = ms912x_connector_get_modes,
 };
-
+//drm connector funcs
 static const struct drm_connector_funcs ms912x_connector_funcs = {
 	.fill_modes = drm_helper_probe_single_connector_modes,
 	.destroy = drm_connector_cleanup,
